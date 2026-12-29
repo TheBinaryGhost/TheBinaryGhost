@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=680&lines=Cybersecurity+%26+GRC+Engineering;Detection+Engineering+%26+AI+Security;Cloud+%26+Application+Security;BSc+(Hons)+Computer+Systems+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=680&lines=Cybersecurity;Governance%2C+Risk+%26+Compliance+(GRC);Artificial+Intelligence;Cloud+Security" alt="Typing SVG" />
 </p>
 
 <p align="center">
