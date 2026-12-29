@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF41&center=true&vCenter=true&width=680&lines=Cybersecurity;Governance%2C+Risk+%26+Compliance+(GRC);Artificial+Intelligence;Cloud+Security" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <a href="https://www.prem-sah.com.np"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=About.me&logoColor=00FF41" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/premkrsah1111"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://hashnode.com/@TheBinaryGhost"><img src="https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" alt="Hashnode" /></a>
